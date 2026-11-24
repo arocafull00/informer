@@ -66,6 +66,7 @@ export function ProescResultsPanel() {
       </div>
       <div className="shrink-0 border-t border-outline-variant bg-surface-container-lowest p-3">
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={handleGeneratePdf}
           disabled={!reportId || !summary.complete || generatingPdf}

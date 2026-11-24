@@ -96,6 +96,7 @@ export function HistoryItem({
       </button>
 
       <button
+        data-cuelume-tap=""
         type="button"
         onClick={onRestore}
         disabled={editing}
@@ -138,6 +139,7 @@ export function HistoryItem({
         </summary>
         <div className="absolute right-0 z-40 mt-1 w-48 space-y-1 rounded-lg border border-outline-variant bg-surface-container-lowest p-1.5 text-on-surface shadow-level-1">
           <button
+            data-cuelume-tap=""
             type="button"
             disabled={reorderingDisabled || isFirst}
             onClick={() => onMove(groupId, index - 1)}
@@ -147,6 +149,7 @@ export function HistoryItem({
             Subir
           </button>
           <button
+            data-cuelume-tap=""
             type="button"
             disabled={reorderingDisabled || isLast}
             onClick={() => onMove(groupId, index + 1)}
@@ -173,6 +176,7 @@ export function HistoryItem({
             </select>
           </label>
           <button
+            data-cuelume-tap=""
             type="button"
             onClick={() => setEditing(true)}
             className="flex min-h-8 w-full items-center gap-2 rounded border-t border-outline-variant px-2 pt-1 text-left text-label-md hover:bg-surface-container-high"
@@ -181,6 +185,7 @@ export function HistoryItem({
             Cambiar paciente
           </button>
           <button
+            data-cuelume-tap=""
             type="button"
             onClick={onDelete}
             className="flex min-h-8 w-full items-center gap-2 rounded px-2 text-left text-label-md text-destructive hover:bg-destructive/10"

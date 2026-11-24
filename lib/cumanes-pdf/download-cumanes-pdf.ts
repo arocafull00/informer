@@ -1,3 +1,4 @@
+import { playCompletionSound } from "@/lib/completion-sound";
 import type { CumanesPdfForm } from "./types";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
 
@@ -19,5 +20,6 @@ export async function downloadCumanesPdf(form: CumanesPdfForm): Promise<void> {
   anchor.href = url;
   anchor.download = getReportPdfFilename(form.patientName, "cumanes");
   anchor.click();
+  playCompletionSound();
   URL.revokeObjectURL(url);
 }

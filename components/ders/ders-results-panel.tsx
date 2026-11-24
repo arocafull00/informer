@@ -152,6 +152,7 @@ export function DersResultsPanel() {
           </p>
         ) : null}
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={handleCopy}
           disabled={!currentReportId || !hasInterpretations}

@@ -84,6 +84,7 @@ export function GroupNameDialog({
 
           <div className="flex justify-end gap-2">
             <button
+              data-cuelume-tap="close"
               type="button"
               onClick={onClose}
               className="interactive-press min-h-9 rounded-lg bg-surface-container px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -91,6 +92,7 @@ export function GroupNameDialog({
               Cancelar
             </button>
             <button
+              data-cuelume-tap=""
               type="submit"
               className="interactive-press min-h-9 rounded-lg bg-primary px-4 py-2 text-label-md text-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >

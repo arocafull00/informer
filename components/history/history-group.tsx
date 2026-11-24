@@ -121,6 +121,7 @@ function HistoryGroupContent({
 
           {group ? (
             <button
+              data-cuelume-tap=""
               type="button"
               onClick={() =>
                 filtering
@@ -171,6 +172,7 @@ function HistoryGroupContent({
               </summary>
               <div className="absolute right-0 z-50 mt-1 w-44 space-y-1 rounded-lg border border-outline-variant bg-surface-container-lowest p-1.5 text-on-surface shadow-level-1">
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   disabled={filtering || groupIndex === 0}
                   onClick={() => onMoveGroup(group.id, groupIndex - 1)}
@@ -180,6 +182,7 @@ function HistoryGroupContent({
                   Subir paciente
                 </button>
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   disabled={filtering || groupIndex === groupCount - 1}
                   onClick={() => onMoveGroup(group.id, groupIndex + 1)}
@@ -189,6 +192,7 @@ function HistoryGroupContent({
                   Bajar paciente
                 </button>
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   onClick={() => onEditGroup(group)}
                   className="flex min-h-8 w-full items-center gap-2 rounded border-t border-outline-variant px-2 pt-1 text-left text-label-md hover:bg-surface-container-high"
@@ -197,6 +201,7 @@ function HistoryGroupContent({
                   Cambiar nombre
                 </button>
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   onClick={() => onDeleteGroup(group, reports.length)}
                   className="flex min-h-8 w-full items-center gap-2 rounded px-2 text-left text-label-md text-destructive hover:bg-destructive/10"

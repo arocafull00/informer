@@ -207,6 +207,7 @@ export function Sidebar() {
 
       <div className="mb-4 space-y-2">
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={() => setNewReportOpen(true)}
           className="interactive-press flex min-h-9 w-full items-center justify-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-label-md text-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
@@ -215,6 +216,7 @@ export function Sidebar() {
           Nuevo test
         </button>
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={() => setGroupDialogOpen(true)}
           className="interactive-press flex min-h-9 w-full items-center justify-center gap-1.5 rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -226,6 +228,7 @@ export function Sidebar() {
 
       <div className="t-acc mb-4 shrink-0" data-open={filtersOpen}>
         <button
+          data-cuelume-tap=""
           type="button"
           aria-expanded={filtersOpen}
           aria-controls={filtersId}
@@ -303,6 +306,7 @@ export function Sidebar() {
               </label>
               {filtersActive ? (
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   onClick={() => {
                     setSearch("");

@@ -1,3 +1,4 @@
+import { playCompletionSound } from "@/lib/completion-sound";
 import type { AdirResultsForm } from "@/lib/adir-scoring";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
 
@@ -19,5 +20,6 @@ export async function downloadAdirPdf(form: AdirResultsForm): Promise<void> {
   anchor.href = url;
   anchor.download = getReportPdfFilename(form.subject.nameOrId, "adi-r");
   anchor.click();
+  playCompletionSound();
   URL.revokeObjectURL(url);
 }

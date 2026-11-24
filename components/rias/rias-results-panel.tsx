@@ -108,6 +108,7 @@ export function RiasResultsPanel() {
         {currentReportId ? (
           <div className="mt-4">
             <button
+              data-cuelume-tap=""
               type="button"
               onClick={handleDownload}
               disabled={!isComplete || generatingPdf}

@@ -368,6 +368,7 @@ export function NewReportDialog({
             {step === 1 ? (
               <>
                 <button
+                  data-cuelume-tap="close"
                   type="button"
                   onClick={onClose}
                   className="interactive-press min-h-9 flex-1 rounded-lg bg-surface-container px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -375,6 +376,7 @@ export function NewReportDialog({
                   Cancelar
                 </button>
                 <button
+                  data-cuelume-tap=""
                   type="submit"
                   disabled={!selectedTest}
                   className="interactive-press min-h-9 flex-1 rounded-lg bg-primary px-3 py-2 text-label-md text-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
@@ -385,6 +387,7 @@ export function NewReportDialog({
             ) : (
               <>
                 <button
+                  data-cuelume-tap=""
                   type="button"
                   onClick={() => setStep(1)}
                   className="interactive-press min-h-9 rounded-lg px-3 py-2 text-label-md text-on-surface-variant hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -392,6 +395,7 @@ export function NewReportDialog({
                   Volver
                 </button>
                 <button
+                  data-cuelume-tap="close"
                   type="button"
                   onClick={onClose}
                   className="interactive-press ml-auto min-h-9 rounded-lg bg-surface-container px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -399,6 +403,7 @@ export function NewReportDialog({
                   Cancelar
                 </button>
                 <button
+                  data-cuelume-tap=""
                   type="submit"
                   disabled={isProesc && !proescCourse}
                   className="interactive-press min-h-9 rounded-lg bg-primary px-4 py-2 text-label-md text-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"

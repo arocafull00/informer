@@ -38,6 +38,7 @@ export function DeleteGroupDialog({
         </DialogHeader>
         <div className="flex justify-end gap-2">
           <button
+            data-cuelume-tap="close"
             type="button"
             onClick={onClose}
             className="interactive-press min-h-9 rounded-lg bg-surface-container px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -45,6 +46,8 @@ export function DeleteGroupDialog({
             Cancelar
           </button>
           <button
+            data-cuelume-tap="close"
+            data-cuelume-emphasis="strong"
             type="button"
             onClick={onConfirm}
             className="interactive-press min-h-9 rounded-lg bg-destructive px-4 py-2 text-label-md text-white hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-destructive focus-visible:ring-offset-2"

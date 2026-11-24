@@ -131,6 +131,7 @@ export function StaicResultsPanel() {
           </p>
         ) : null}
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={handleCopy}
           disabled={!currentReportId}

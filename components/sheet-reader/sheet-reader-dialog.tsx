@@ -194,6 +194,7 @@ function ReviewItem({
           const selected = choice === value;
           return (
             <button
+              data-cuelume-tap=""
               key={box.value}
               type="button"
               aria-pressed={selected}

@@ -49,6 +49,8 @@ function Button({
   return (
     <ButtonPrimitive
       data-slot="button"
+      data-cuelume-tap={variant === "destructive" ? "close" : ""}
+      data-cuelume-emphasis={variant === "destructive" ? "strong" : undefined}
       className={cn(buttonVariants({ variant, size, className }))}
       {...props}
     />

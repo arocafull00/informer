@@ -93,6 +93,7 @@ export function MarkdownPreview() {
 
       <div className="flex shrink-0 gap-2 border-t border-outline-variant bg-surface-container-lowest p-3">
         <button
+          data-cuelume-tap=""
           type="button"
           onClick={handleCopyText}
           className="interactive-press flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-lg bg-surface-container px-3 py-2 text-label-md text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -111,6 +112,7 @@ export function MarkdownPreview() {
         </button>
         {currentReportId ? (
           <button
+            data-cuelume-tap=""
             type="button"
             onClick={handleGenerate}
             className="interactive-press flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-label-md text-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"

@@ -24,6 +24,8 @@ export function ScoreOptionButton({
   if (variant === "labeled") {
     return (
       <button
+        data-cuelume-select=""
+        data-cuelume-emphasis="strong"
         type="button"
         aria-label={ariaLabel}
         aria-pressed={isSelected}
@@ -57,6 +59,8 @@ export function ScoreOptionButton({
 
   return (
     <button
+      data-cuelume-select=""
+      data-cuelume-emphasis="strong"
       type="button"
       title={label}
       aria-label={ariaLabel}

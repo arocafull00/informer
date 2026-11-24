@@ -1,3 +1,4 @@
+import { playCompletionSound } from "@/lib/completion-sound";
 import type { ProescCourse } from "@/lib/proesc-scoring";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
 
@@ -19,5 +20,6 @@ export async function downloadProescPdf(input: {
   anchor.href = url;
   anchor.download = getReportPdfFilename(input.patientName, "proesc");
   anchor.click();
+  playCompletionSound();
   URL.revokeObjectURL(url);
 }

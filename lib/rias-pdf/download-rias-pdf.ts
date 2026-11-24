@@ -1,3 +1,4 @@
+import { playCompletionSound } from "@/lib/completion-sound";
 import type { RiasResultsForm } from "@/lib/rias-scoring";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
 
@@ -7,6 +8,7 @@ async function downloadPdfBlob(blob: Blob, filename: string): Promise<void> {
   anchor.href = url;
   anchor.download = filename;
   anchor.click();
+  playCompletionSound();
   URL.revokeObjectURL(url);
 }
 
