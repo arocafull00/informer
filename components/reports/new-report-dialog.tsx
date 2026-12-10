@@ -65,6 +65,11 @@ const reportTypes: {
     description: "Observación adaptada a población infantil.",
   },
   {
+    value: "ADOS2_MODULO1",
+    label: "ADOS-2 Módulo 1",
+    description: "Pre-verbal o palabras sueltas, a partir de 31 meses.",
+  },
+  {
     value: "CUMANES",
     label: "CUMANES",
     description: "Madurez neuropsicológica en población escolar.",

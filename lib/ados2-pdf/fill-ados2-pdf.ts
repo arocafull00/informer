@@ -11,18 +11,26 @@ import type {
   Ados2PdfTextField,
 } from "./types";
 
+const TEMPLATE_FILES: Record<Ados2PdfTest, { fields: string; pdf: string }> = {
+  ADOS2_ADULTO: {
+    fields: "ados2-adulto-pdf-fields.json",
+    pdf: "ADOS2-adulto.pdf",
+  },
+  ADOS2_NINO: { fields: "ados2-nino-pdf-fields.json", pdf: "ADOS2-niño.pdf" },
+  ADOS2_MODULO1: {
+    fields: "ados2-modulo1-pdf-fields.json",
+    pdf: "ADOS2-modulo1.pdf",
+  },
+};
+
 function loadFieldMap(test: Ados2PdfTest): Ados2PdfFieldMap {
-  const fileName =
-    test === "ADOS2_NINO"
-      ? "ados2-nino-pdf-fields.json"
-      : "ados2-adulto-pdf-fields.json";
+  const fileName = TEMPLATE_FILES[test].fields;
   const mapPath = path.join(process.cwd(), "data", fileName);
   return JSON.parse(readFileSync(mapPath, "utf8")) as Ados2PdfFieldMap;
 }
 
 function loadTemplateBytes(test: Ados2PdfTest): Uint8Array {
-  const fileName =
-    test === "ADOS2_NINO" ? "ADOS2-niño.pdf" : "ADOS2-adulto.pdf";
+  const fileName = TEMPLATE_FILES[test].pdf;
   const templatePath = path.join(process.cwd(), "data", fileName);
   return readFileSync(templatePath);
 }
@@ -129,6 +137,34 @@ function getClassification(test: Ados2PdfTest, total: number): string {
   return "No TEA";
 }
 
+function buildModulo1FieldValues(
+  form: Ados2PdfForm,
+  values: Record<string, string>,
+): Record<string, string> {
+  const { summary } = form;
+  const column = summary.module1Algorithm;
+  if (!column) return values;
+
+  for (const domain of summary.domains) {
+    for (const row of domain.rows) {
+      if (row.score === null) continue;
+      values[`scores.${row.itemCode}.${column}`] = String(row.score);
+    }
+    if (domain.total !== null) {
+      values[`totals.${domain.id}.${column}`] = String(domain.total);
+    }
+  }
+
+  if (summary.cPlusIsr !== null) {
+    values[`totals.asPlusCrr.${column}`] = String(summary.cPlusIsr);
+  }
+  if (summary.classification) {
+    values["clasificacion"] = summary.classification;
+  }
+
+  return values;
+}
+
 function buildFieldValues(form: Ados2PdfForm): Record<string, string> {
   const values: Record<string, string> = {};
   const { summary, subject } = form;
@@ -143,6 +179,10 @@ function buildFieldValues(form: Ados2PdfForm): Record<string, string> {
 
   if (subject.sex === "mujer") {
     values["subject.sex.mujer"] = "1";
+  }
+
+  if (form.test === "ADOS2_MODULO1") {
+    return buildModulo1FieldValues(form, values);
   }
 
   for (const domain of summary.domains) {

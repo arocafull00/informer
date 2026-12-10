@@ -8,6 +8,7 @@ const FEMININE_REPLACEMENTS: [string, string][] = [
   ["entenderlo", "entenderla"],
   ["enfadado", "enfadada"],
   ["inquieto", "inquieta"],
+  ["quieto", "quieta"],
   ["sentado", "sentada"],
   ["sí mismo", "sí misma"],
   ["ocupado", "ocupada"],

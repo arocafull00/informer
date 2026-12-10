@@ -1,7 +1,7 @@
 import type { Ados2ScoreSummary } from "@/lib/ados2-scoring";
 import type { TestType } from "@/lib/types";
 
-export type Ados2PdfTest = "ADOS2_ADULTO" | "ADOS2_NINO";
+export type Ados2PdfTest = "ADOS2_ADULTO" | "ADOS2_NINO" | "ADOS2_MODULO1";
 
 export type Ados2SubjectSex = "varon" | "mujer" | "";
 
@@ -32,8 +32,18 @@ export type Ados2PdfForm = {
 };
 
 export function isAdos2PdfTest(test: TestType): test is Ados2PdfTest {
-  return test === "ADOS2_ADULTO" || test === "ADOS2_NINO";
+  return (
+    test === "ADOS2_ADULTO" ||
+    test === "ADOS2_NINO" ||
+    test === "ADOS2_MODULO1"
+  );
 }
+
+export const ADOS2_PDF_FILE_IDS: Record<Ados2PdfTest, string> = {
+  ADOS2_ADULTO: "ados2-adulto",
+  ADOS2_NINO: "ados2-nino",
+  ADOS2_MODULO1: "ados2-modulo1",
+};
 
 export type Ados2PdfTextAlign = "left" | "center" | "right";
 

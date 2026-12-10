@@ -1,5 +1,9 @@
 import { fillAdos2Pdf } from "@/lib/ados2-pdf/fill-ados2-pdf";
-import { isAdos2PdfTest, type Ados2PdfForm } from "@/lib/ados2-pdf/types";
+import {
+  ADOS2_PDF_FILE_IDS,
+  isAdos2PdfTest,
+  type Ados2PdfForm,
+} from "@/lib/ados2-pdf/types";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
 
 export const runtime = "nodejs";
@@ -20,7 +24,7 @@ export async function POST(request: Request) {
     const pdfBytes = await fillAdos2Pdf(form);
     const filename = getReportPdfFilename(
       form.subject.identification,
-      form.test === "ADOS2_NINO" ? "ados2-nino" : "ados2-adulto",
+      ADOS2_PDF_FILE_IDS[form.test],
     );
 
     return new Response(Buffer.from(pdfBytes), {

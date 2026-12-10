@@ -4,6 +4,7 @@ export type PdfTemplateId =
   | "rias-grafica"
   | "ados2-nino"
   | "ados2-adulto"
+  | "ados2-modulo1"
   | "cumanes";
 
 export type PdfTemplate = {
@@ -42,6 +43,12 @@ export const PDF_TEMPLATES: PdfTemplate[] = [
     id: "ados2-adulto",
     label: "ADOS-2 Adulto",
     imageSrc: "/pdf/ados2-adulto.png",
+    pageSize: { width: 595, height: 842 },
+  },
+  {
+    id: "ados2-modulo1",
+    label: "ADOS-2 Módulo 1",
+    imageSrc: "/pdf/ados2-modulo1.png",
     pageSize: { width: 595, height: 842 },
   },
   {

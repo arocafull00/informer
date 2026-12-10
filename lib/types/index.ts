@@ -11,6 +11,7 @@ export type TestType =
   | "ADIR"
   | "ADOS2_ADULTO"
   | "ADOS2_NINO"
+  | "ADOS2_MODULO1"
   | "CUMANES"
   | "CARAS_R"
   | "STAI"

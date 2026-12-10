@@ -2,7 +2,12 @@ import { playCompletionSound } from "@/lib/completion-sound";
 import type { Ados2ScoreSummary } from "@/lib/ados2-scoring";
 import type { TestType } from "@/lib/types";
 import { getReportPdfFilename } from "@/lib/pdf/report-filename";
-import { isAdos2PdfTest, type Ados2PdfForm, type Ados2Subject } from "./types";
+import {
+  ADOS2_PDF_FILE_IDS,
+  isAdos2PdfTest,
+  type Ados2PdfForm,
+  type Ados2Subject,
+} from "./types";
 
 export async function downloadAdos2Pdf(
   test: TestType,
@@ -31,7 +36,7 @@ export async function downloadAdos2Pdf(
   anchor.href = url;
   anchor.download = getReportPdfFilename(
     subject.identification,
-    test === "ADOS2_NINO" ? "ados2-nino" : "ados2-adulto",
+    ADOS2_PDF_FILE_IDS[test],
   );
   anchor.click();
   playCompletionSound();

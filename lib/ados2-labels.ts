@@ -1,7 +1,11 @@
 import type { TestType } from "@/lib/types";
 
 export function isAdos2Test(test: TestType): boolean {
-  return test === "ADOS2_ADULTO" || test === "ADOS2_NINO";
+  return (
+    test === "ADOS2_ADULTO" ||
+    test === "ADOS2_NINO" ||
+    test === "ADOS2_MODULO1"
+  );
 }
 
 export function ados2SectionLetter(sectionNumber: number): string {

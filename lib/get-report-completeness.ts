@@ -52,7 +52,8 @@ export function getReportCompleteness(
     }
     case "ADIR":
     case "ADOS2_ADULTO":
-    case "ADOS2_NINO": {
+    case "ADOS2_NINO":
+    case "ADOS2_MODULO1": {
       const { answeredCount, totalCount } = countQuestionnaireProgress(
         report.test,
         report.answers

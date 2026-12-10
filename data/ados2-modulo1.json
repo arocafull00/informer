@@ -1,0 +1,477 @@
+[
+  {
+    "id": "ados2-modulo1-01",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "1",
+    "question": "Nivel general de lenguaje oral no ecolálico",
+    "answers": {
+      "0": "Usa con regularidad verbalizaciones de dos o más palabras.",
+      "1": "Usa frases solo de forma ocasional; en general emplea palabras sueltas.",
+      "2": "Solo se reconocen palabras sueltas o aproximaciones de palabras; utiliza al menos cinco palabras distintas a lo largo de la sesión.",
+      "3": "Dice al menos una palabra o aproximación de palabra, pero menos de cinco durante la sesión.",
+      "4": "No hay uso espontáneo de palabras ni de aproximaciones de palabras."
+    }
+  },
+  {
+    "id": "ados2-modulo1-02",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "2",
+    "question": "Frecuencia de la vocalización espontánea dirigida a otros",
+    "answers": {
+      "0": "Dirige vocalizaciones al familiar o al examinador en varios contextos pragmáticos, incluidas vocalizaciones para ser amigable o expresar interés, además de para expresar sus necesidades.",
+      "1": "Dirige vocalizaciones al familiar o al examinador de forma consistente en un solo contexto, o dirige pocas vocalizaciones en varios contextos pragmáticos.",
+      "2": "Dirige vocalizaciones esporádicas al familiar o al examinador de manera inconsistente y en pocos contextos.",
+      "3": "Las vocalizaciones no se dirigen nunca o casi nunca al familiar o al examinador, o casi no vocaliza."
+    }
+  },
+  {
+    "id": "ados2-modulo1-03",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "3",
+    "question": "Entonación de las vocalizaciones o verbalizaciones",
+    "answers": {
+      "0": "Entonación normal, con variación apropiada, sin peculiaridades ni rarezas.",
+      "1": "Poca variación de timbre o tono; entonación plana o exagerada, o alguna otra entonación peculiar.",
+      "2": "Entonación rara o tono de voz y acento inapropiados; vocalizaciones marcadamente planas o mecánicas, sin tono, o llanto extraño.",
+      "8": "No hay suficientes vocalizaciones para poder valorar la entonación."
+    }
+  },
+  {
+    "id": "ados2-modulo1-04",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "4",
+    "question": "Ecolalia inmediata",
+    "answers": {
+      "0": "No repite el habla de otras personas.",
+      "1": "Ecolalia ocasional.",
+      "2": "Repite palabras o frases con frecuencia, aunque también muestra algo de lenguaje espontáneo, que puede ser estereotipado.",
+      "3": "El habla consiste principalmente en ecolalia inmediata.",
+      "8": "No se ha percibido ecolalia, pero el lenguaje es demasiado limitado para valorarla."
+    }
+  },
+  {
+    "id": "ados2-modulo1-05",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "5",
+    "question": "Uso estereotipado o idiosincrásico de palabras o frases",
+    "answers": {
+      "0": "Nunca o casi nunca usa palabras o frases estereotipadas o idiosincrásicas.",
+      "1": "El uso de palabras o frases es más repetitivo que en la mayoría de los niños con su nivel de lenguaje, sin ser claramente raro, o produce ocasionalmente vocalizaciones estereotipadas o palabras raras junto con otro lenguaje espontáneo flexible.",
+      "2": "Utiliza a menudo vocalizaciones estereotipadas o palabras o frases raras, junto con lenguaje adicional.",
+      "3": "Utiliza frecuentemente habla rara o estereotipada y raramente usa habla espontánea no estereotipada.",
+      "8": "El lenguaje es demasiado limitado para valorarlo."
+    }
+  },
+  {
+    "id": "ados2-modulo1-06",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "6",
+    "question": "Uso del cuerpo de otro",
+    "answers": {
+      "0": "No utiliza el cuerpo de otra persona para un objetivo concreto, salvo cuando otras estrategias no han funcionado y lo acompaña de mirada coordinada.",
+      "1": "Toma la mano del adulto y lo lleva a distintos lugares sin mirada ni contacto visual coordinado, pero no la coloca sobre los objetos ni la usa como herramienta.",
+      "2": "Coloca la mano del adulto u otra parte de su cuerpo sobre un objeto, o usa la mano del adulto como herramienta o para hacer un gesto en su lugar.",
+      "8": "Comunicación espontánea escasa o inexistente."
+    }
+  },
+  {
+    "id": "ados2-modulo1-07",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "7",
+    "question": "Señalar",
+    "answers": {
+      "0": "Señala con el dedo índice objetos a distancia, coordinando la mirada hacia el objeto y la persona, en al menos dos actividades.",
+      "1": "Señala objetos, pero sin la flexibilidad ni la frecuencia suficientes, sin coordinar la mirada, con una aproximación del gesto o solo hacia objetos cercanos.",
+      "2": "Señala únicamente cuando está cerca de tocar o tocando un objeto, sin coordinarlo con la mirada ni con una vocalización.",
+      "3": "No señala objetos."
+    }
+  },
+  {
+    "id": "ados2-modulo1-08",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 1,
+    "section": "LENGUAJE Y COMUNICACIÓN",
+    "code": "8",
+    "question": "Gestos",
+    "answers": {
+      "0": "Usa espontáneamente al menos dos gestos diferentes (descriptivos, convencionales, emocionales o instrumentales), alguno de ellos más de una vez.",
+      "1": "Usa espontáneamente gestos descriptivos, convencionales, instrumentales o emocionales, pero exagerados o limitados en rango o variedad de contextos.",
+      "2": "No usa espontáneamente gestos descriptivos, convencionales, instrumentales o emocionales, o solo los usa de forma inapropiada.",
+      "8": "No se puede valorar por una dificultad motora severa."
+    }
+  },
+  {
+    "id": "ados2-modulo1-09",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "1",
+    "question": "Contacto visual inusual",
+    "answers": {
+      "0": "Mirada apropiada, con cambios sutiles entremezclados con otro tipo de comunicación.",
+      "2": "Establece un contacto visual modulado pobremente para iniciar, terminar o regular una interacción social."
+    }
+  },
+  {
+    "id": "ados2-modulo1-10",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "2",
+    "question": "Sonrisa social correspondida",
+    "answers": {
+      "0": "Sonríe inmediatamente en respuesta a una de las dos primeras sonrisas del examinador o del familiar.",
+      "1": "Sonríe de forma demorada o parcial ante las primeras sonrisas, solo tras varias sonrisas o solo ante una petición específica.",
+      "2": "Sonríe a un adulto únicamente después de que le hagan cosquillas o le toquen, o ante una acción repetida con componente físico.",
+      "3": "No sonríe en respuesta a otra persona."
+    }
+  },
+  {
+    "id": "ados2-modulo1-11",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "3",
+    "question": "Expresiones faciales dirigidas a otros",
+    "answers": {
+      "0": "Dirige al familiar o al examinador diversas expresiones faciales apropiadas para comunicar estados emocionales o cognitivos.",
+      "1": "Dirige algunas expresiones faciales al examinador o al familiar, aunque con poca variedad o solo ante emociones extremas.",
+      "2": "No dirige expresiones faciales apropiadas a los demás."
+    }
+  },
+  {
+    "id": "ados2-modulo1-12",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "4",
+    "question": "Integración de la mirada y otras conductas durante las iniciaciones sociales",
+    "answers": {
+      "0": "Utiliza eficientemente el contacto visual junto con palabras, vocalizaciones o gestos para comunicar una intención social.",
+      "1": "Utiliza el contacto visual y otras estrategias para comunicarse, pero de forma independiente, sin coordinarlas entre sí.",
+      "2": "Utiliza o el contacto visual u otras estrategias (vocalización, gestos) para comunicar una intención social.",
+      "3": "No utiliza ni contacto visual ni otras estrategias para comunicar intención social, o no hay iniciaciones sociales."
+    }
+  },
+  {
+    "id": "ados2-modulo1-13",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "5",
+    "question": "Disfrute compartido durante la interacción",
+    "answers": {
+      "0": "Muestra disfrute claro con el examinador, adecuado al contexto y en más de una actividad.",
+      "1": "Muestra cierto disfrute adecuado con el examinador, o una muestra clara de disfrute dirigida a él en una sola interacción.",
+      "2": "Muestra escaso o nulo disfrute con el examinador, aunque disfruta de sus propias actividades, con el familiar o con los materiales.",
+      "3": "Muestra poco o ningún disfrute durante la evaluación y poco interés en los juguetes."
+    }
+  },
+  {
+    "id": "ados2-modulo1-14",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "6",
+    "question": "Respuesta al nombre",
+    "answers": {
+      "0": "Mira hacia el examinador y establece contacto visual inmediatamente en al menos uno de los dos primeros intentos.",
+      "1": "Mira al familiar y establece contacto visual tras el primer o segundo intento de llamarle por su nombre, o responde en el tercer o cuarto intento del examinador.",
+      "2": "No establece contacto visual inmediatamente tras llamarle por su nombre en varias ocasiones, aunque cambia la orientación de la mirada brevemente o con retraso, o responde a sonidos llamativos.",
+      "3": "No mira al examinador ni al familiar tras ningún intento puramente verbal de conseguir su atención."
+    }
+  },
+  {
+    "id": "ados2-modulo1-15",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "7",
+    "question": "Pedir",
+    "answers": {
+      "0": "Pide integrando apropiadamente el contacto visual con al menos otro comportamiento (vocalización, gesto o acercar un objeto) e indica claramente lo que quiere.",
+      "1": "Pide mediante vocalizaciones, gestos o acercando objetos, pero sin integrarlos con el contacto visual, o hace peticiones breves sin persistir.",
+      "2": "No hace una petición directa, pero usa algún medio físico para pedir, como tirar de la mano del examinador hacia un objeto.",
+      "3": "Puede intentar activar el objeto por sí mismo, pero no pide ayuda al adulto de ninguna forma."
+    }
+  },
+  {
+    "id": "ados2-modulo1-16",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "8",
+    "question": "Dar",
+    "answers": {
+      "0": "Entrega espontáneamente juguetes u objetos a otras personas en múltiples contextos, incluido con el propósito de compartir.",
+      "1": "Da objetos a otras personas solo para recibir ayuda o como parte de una rutina, en un único contexto.",
+      "2": "Nunca o casi nunca da algo a otra persona."
+    }
+  },
+  {
+    "id": "ados2-modulo1-17",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "9",
+    "question": "Mostrar",
+    "answers": {
+      "0": "Muestra espontáneamente juguetes u objetos, sosteniéndolos o colocándolos delante de un adulto y estableciendo contacto visual.",
+      "1": "Muestra objetos de manera parcial o inconsistente, sin coordinarlo con el contacto visual o solo en una ocasión.",
+      "2": "No muestra objetos a otras personas."
+    }
+  },
+  {
+    "id": "ados2-modulo1-18",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "10",
+    "question": "Iniciación espontánea de la atención conjunta",
+    "answers": {
+      "0": "Usa el contacto visual integrado para dirigir la atención de un adulto hacia un objeto fuera del alcance, alternando la mirada entre el objeto y la persona.",
+      "1": "Hace referencias parciales a un objeto fuera del alcance para dirigir la atención de un adulto, pero sin coordinar la mirada con la otra persona.",
+      "2": "No hay iniciaciones espontáneas de atención conjunta para dirigir la atención del adulto hacia un objeto fuera de su alcance."
+    }
+  },
+  {
+    "id": "ados2-modulo1-19",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "11",
+    "question": "Respuesta a la atención conjunta",
+    "answers": {
+      "0": "Sigue la mirada del examinador hacia el objeto indicado sin necesidad de que señale.",
+      "1": "Sigue la acción de señalar del examinador, mirando al objeto o en su dirección.",
+      "2": "No sigue la mirada ni el señalamiento del examinador, pero mira el objeto cuando se activa.",
+      "3": "No se orienta hacia el objeto incluso cuando este está activado."
+    }
+  },
+  {
+    "id": "ados2-modulo1-20",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "12",
+    "question": "Características de las iniciaciones sociales",
+    "answers": {
+      "0": "Usa de forma efectiva formas verbales y no verbales para realizar iniciaciones sociales claras, adecuadas al contexto, hacia el examinador o el familiar.",
+      "1": "Las iniciaciones sociales son ligeramente inusuales o se limitan a demandas personales o a sus intereses, aunque con alguna intención de implicar al otro.",
+      "2": "Las iniciaciones sociales a menudo carecen de integración en el contexto o de naturaleza social, o alguna es claramente inapropiada.",
+      "3": "No hay iniciaciones sociales de ningún tipo."
+    }
+  },
+  {
+    "id": "ados2-modulo1-21",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "13a",
+    "question": "Cantidad de iniciaciones sociales / mantenimiento de la atención: examinador",
+    "answers": {
+      "0": "Intentos frecuentes de captar o mantener la atención del examinador o de dirigirla hacia objetos o acciones de su interés.",
+      "1": "Algunos intentos de captar, mantener o dirigir la atención del examinador, pero con escasa frecuencia o en pocas actividades.",
+      "2": "Intentos ocasionales de captar, mantener o dirigir la atención del examinador, incluidas iniciaciones solo para buscar consuelo.",
+      "3": "Muestra poca preocupación por si el examinador le presta atención, salvo cuando necesita ayuda.",
+      "7": "Demandas de atención inusualmente frecuentes, intensas o excesivas hacia el examinador."
+    }
+  },
+  {
+    "id": "ados2-modulo1-22",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "13b",
+    "question": "Cantidad de iniciaciones sociales / mantenimiento de la atención: familiar o cuidador",
+    "answers": {
+      "0": "Intentos frecuentes de captar o mantener la atención del familiar o de dirigirla hacia objetos o acciones de su interés.",
+      "1": "Algunos intentos de captar, mantener o dirigir la atención del familiar, pero con escasa frecuencia o en pocas actividades.",
+      "2": "Intentos ocasionales de captar, mantener o dirigir la atención del familiar, incluidas iniciaciones solo para buscar consuelo.",
+      "3": "Muestra poca preocupación por si el familiar le presta atención, salvo cuando necesita ayuda.",
+      "7": "Demandas de atención inusualmente frecuentes, intensas o excesivas hacia el familiar.",
+      "8": "El familiar o cuidador no estuvo presente durante la evaluación."
+    }
+  },
+  {
+    "id": "ados2-modulo1-23",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "14",
+    "question": "Calidad de la respuesta social",
+    "answers": {
+      "0": "Muestra una gama adecuada de respuestas sociales, variadas según las situaciones y presiones.",
+      "1": "Reacciona en la mayoría de los contextos sociales, pero de forma algo limitada, embarazosa, inapropiada, inconsistente o negativa.",
+      "2": "Respuestas extrañas, estereotipadas, muy poco variadas o inapropiadas para el contexto.",
+      "3": "Respuesta mínima o inexistente a los intentos del examinador por implicarle."
+    }
+  },
+  {
+    "id": "ados2-modulo1-24",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "15",
+    "question": "Nivel de implicación",
+    "answers": {
+      "0": "Se implica espontáneamente y muestra interés en las actividades de manera consistente.",
+      "1": "Se implica espontáneamente, aunque de forma inconsistente.",
+      "2": "Se implica solo cuando el examinador se esfuerza en obtener y mantener su interés.",
+      "3": "No se implica aunque el examinador se esfuerce, o solo lo hace cuando hay contacto físico."
+    }
+  },
+  {
+    "id": "ados2-modulo1-25",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 2,
+    "section": "INTERACCIÓN SOCIAL RECÍPROCA",
+    "code": "16",
+    "question": "Calidad general de la relación",
+    "answers": {
+      "0": "La interacción es agradable y apropiada al contexto de la evaluación.",
+      "1": "La interacción es agradable a veces, pero no de forma sostenida.",
+      "2": "Interacción unilateral o inusual que resulta en una sesión ligeramente incómoda.",
+      "3": "Muestra una consideración mínima hacia el examinador, o la observación resulta marcadamente difícil o incómoda."
+    }
+  },
+  {
+    "id": "ados2-modulo1-26",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 3,
+    "section": "JUEGO",
+    "code": "1",
+    "question": "Juego funcional con objetos",
+    "answers": {
+      "0": "Juega espontáneamente con diversos juguetes de manera convencional, incluido el juego con varias miniaturas o juguetes figurativos.",
+      "1": "Realiza algo de juego funcional espontáneo con al menos una miniatura o juguete figurativo.",
+      "2": "Únicamente juega de manera adecuada con juguetes de causa y efecto o de construcción, o imita el juego representacional.",
+      "3": "No juega con los juguetes o únicamente lo hace de manera estereotipada."
+    }
+  },
+  {
+    "id": "ados2-modulo1-27",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 3,
+    "section": "JUEGO",
+    "code": "2",
+    "question": "Imaginación y creatividad",
+    "answers": {
+      "0": "Usa espontáneamente la muñeca u otro objeto como agente independiente, o usa objetos para representar otros.",
+      "1": "Realiza juego simbólico espontáneo con la muñeca o con otros objetos, pero sin usarlos como agentes independientes ni para representar otra cosa.",
+      "2": "Imita el juego simbólico, pero no hay juego simbólico espontáneo.",
+      "3": "No hay juego simbólico espontáneo ni imitado."
+    }
+  },
+  {
+    "id": "ados2-modulo1-28",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 4,
+    "section": "COMPORTAMIENTOS ESTEREOTIPADOS E INTERESES RESTRINGIDOS",
+    "code": "1",
+    "question": "Interés sensorial inusual en los materiales de juego o en las personas",
+    "answers": {
+      "0": "No presenta intereses sensoriales inusuales ni comportamientos de búsqueda sensorial.",
+      "1": "Posibles intereses sensoriales poco claros, o un único caso claro de interés sensorial inusual.",
+      "2": "Interés evidente por elementos sensoriales de objetos, materiales o personas, con dos o más ejemplos claros.",
+      "3": "Comportamientos de búsqueda sensorial evidentes e inusuales en al menos dos actividades, que pueden interferir con la evaluación."
+    }
+  },
+  {
+    "id": "ados2-modulo1-29",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 4,
+    "section": "COMPORTAMIENTOS ESTEREOTIPADOS E INTERESES RESTRINGIDOS",
+    "code": "2",
+    "question": "Manierismos de manos y dedos y otros manierismos complejos",
+    "answers": {
+      "0": "No presenta manierismos.",
+      "1": "Manierismos inusuales o repetitivos de manos y dedos o manierismos complejos no tan claros como en el código 2.",
+      "2": "Movimientos rápidos o retorcimientos de dedos evidentes, o manierismos complejos, estereotipias o posturas claras.",
+      "3": "Los manierismos aparecen frecuentemente en al menos dos actividades o interfieren con la evaluación."
+    }
+  },
+  {
+    "id": "ados2-modulo1-30",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 4,
+    "section": "COMPORTAMIENTOS ESTEREOTIPADOS E INTERESES RESTRINGIDOS",
+    "code": "3",
+    "question": "Conducta autolesiva",
+    "answers": {
+      "0": "No intenta autolesionarse.",
+      "1": "Autolesión dudosa o posible, o un ejemplo infrecuente pero claro de autolesión.",
+      "2": "Más de un ejemplo claro de autolesión, como golpearse la cabeza, abofetearse, tirarse del pelo o morderse."
+    }
+  },
+  {
+    "id": "ados2-modulo1-31",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 4,
+    "section": "COMPORTAMIENTOS ESTEREOTIPADOS E INTERESES RESTRINGIDOS",
+    "code": "4",
+    "question": "Intereses inusualmente repetitivos o comportamientos estereotipados",
+    "answers": {
+      "0": "No hubo comportamientos repetitivos ni estereotipados durante la evaluación.",
+      "1": "Presenta un interés o comportamiento repetitivo o estereotipado hasta el punto de ser inusual, que no interfiere con las actividades.",
+      "2": "Intereses o comportamientos claramente repetitivos o estereotipados que pueden interferir con las actividades, aunque es posible redirigir su atención.",
+      "3": "Los intereses o comportamientos repetitivos constituyen la mayoría de sus intereses, o muestra resistencia o angustia ante los intentos de redirigir su atención."
+    }
+  },
+  {
+    "id": "ados2-modulo1-32",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 5,
+    "section": "OTROS COMPORTAMIENTOS ANORMALES",
+    "code": "1",
+    "question": "Elevado nivel de actividad",
+    "answers": {
+      "0": "Se sienta o se queda quieto adecuadamente cuando se espera que lo haga.",
+      "1": "Se sienta cuando claramente se espera, pero se mueve constantemente o se levanta del asiento.",
+      "2": "Está inquieto; tiene más actividad que otros niños de su nivel de desarrollo.",
+      "3": "Se mueve sin parar y de manera enérgica por la habitación; el nivel de actividad interfiere con la evaluación.",
+      "7": "Muy quieto, con muy poca actividad."
+    }
+  },
+  {
+    "id": "ados2-modulo1-33",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 5,
+    "section": "OTROS COMPORTAMIENTOS ANORMALES",
+    "code": "2",
+    "question": "Berrinches, agresiones, comportamientos negativos o disruptivos",
+    "answers": {
+      "0": "No se muestra enfadado, disruptivo, negativo, destructivo ni agresivo durante la evaluación.",
+      "1": "Muestra un ejemplo leve de enfado, agresividad, negativismo o conducta intencionadamente disruptiva.",
+      "2": "Muestra más de un comportamiento intencionadamente disruptivo o moderadamente agresivo.",
+      "3": "Muestra negativismo marcado o repetitivo, berrinches o agresiones importantes."
+    }
+  },
+  {
+    "id": "ados2-modulo1-34",
+    "test": "ADOS2_MODULO1",
+    "sectionNumber": 5,
+    "section": "OTROS COMPORTAMIENTOS ANORMALES",
+    "code": "3",
+    "question": "Ansiedad",
+    "answers": {
+      "0": "No hay ansiedad evidente.",
+      "1": "Signos leves de ansiedad, especialmente al principio de la evaluación, o ansiedad marcada solo ante una petición, juguete o tarea concreta.",
+      "2": "Ansiedad marcada ante más de un juguete o tarea, o varias veces a lo largo de la evaluación."
+    }
+  }
+]

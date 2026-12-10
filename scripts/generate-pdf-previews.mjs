@@ -40,6 +40,12 @@ const templates = [
     height: 842,
   },
   {
+    input: path.join(root, "data", "ADOS2-modulo1.pdf"),
+    output: path.join(outDir, "ados2-modulo1.png"),
+    width: 595,
+    height: 842,
+  },
+  {
     input: path.join(root, "data", "cumanes.pdf"),
     output: path.join(outDir, "cumanes.png"),
     width: 596,

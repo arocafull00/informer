@@ -1,6 +1,7 @@
 import {
   ados2SectionHeading,
   formatAdos2SectionName,
+  isAdos2Test,
 } from "@/lib/ados2-labels";
 import { applyGenderedPhrasing } from "@/lib/gendered-phrasing";
 import type { Question } from "@/lib/types";
@@ -106,7 +107,7 @@ export function generateMarkdown(
     return generateAdirMarkdown(questions, answers, patientSex);
   }
 
-  if (test === "ADOS2_ADULTO" || test === "ADOS2_NINO") {
+  if (isAdos2Test(test)) {
     return generateAdos2Markdown(questions, answers, patientSex);
   }
 
